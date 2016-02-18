@@ -1,5 +1,4 @@
-**Arduino Project (Term 3)**
-OR **Minecraft Project (Term 3)** TBD
+**Minecraft Project (Term 3)**
 
 *Team:*
 - Gabriel Masi (OGGabe)
