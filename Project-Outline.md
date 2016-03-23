@@ -3,10 +3,11 @@
 Group members: Alessio Cusmano, Willem Dugas and Gabriel Masi
 
 ***
+**OVERVIEW**
 PROJECT #4 - VAULT SECURITY SYSTEM:
 
 ***
-**MATERIALS OF TERM 3 PROJECT**
+**MATERIALS**
 
 PROJECT #4 - VAULT SECURITY SYSTEM:
 * 
