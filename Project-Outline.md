@@ -3,10 +3,10 @@
 Group members: Alessio Cusmano, Willem Dugas and Gabriel Masi
 
 ***
-**PROJECT #4 - TBD:** (TBD)
+**PROJECT #4 - VAULT SECURITY SYSTEM:**
 
 ***
-**PROJECT #4 - TBD**
+**PROJECT #4 - VAULT SECURITY SYSTEM:**
 * 
 
 ***
