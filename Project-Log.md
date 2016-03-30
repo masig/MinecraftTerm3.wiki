@@ -9,5 +9,5 @@ _**--- PROJECT #4 COMMENCEMENT ---**_
 23/03/2016 - 9:52 AM [Password recognition coding commenced]
 
 23/03/2016 - 10:13 AM [Successful implementation of password code (requires further editing)]
-
+***
 30/03/2016 - 1:00 PM [Vault door permanently locked]
