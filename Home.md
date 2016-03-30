@@ -5,4 +5,4 @@
 - Alessio Cusmano (OGCusmano)
 - Willem Dugas (OGDugas)
 
-![](http://imgur.com/jmFcZZG)
+http://i.imgur.com/jmFcZZG.png
