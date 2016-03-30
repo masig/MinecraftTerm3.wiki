@@ -11,3 +11,5 @@ _**--- PROJECT #4 COMMENCEMENT ---**_
 23/03/2016 - 10:13 AM [Successful implementation of password code (requires further editing)]
 ***
 30/03/2016 - 1:00 PM [Vault door permanently locked]
+
+30/03/2016 - 2:05 PM [Password incorrect message; attempts left; minutes till next attempt]
