@@ -15,3 +15,5 @@ _**--- PROJECT #4 COMMENCEMENT ---**_
 30/03/2016 - 2:05 PM [Password incorrect message; attempts left; minutes till next attempt]
 ***
 01/04/2016 - 2:24 PM [Creation of lava pit]
+
+![](http://i.imgur.com/DDBVLL0.jpg)
