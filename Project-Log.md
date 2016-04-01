@@ -13,6 +13,8 @@ _**--- PROJECT #4 COMMENCEMENT ---**_
 30/03/2016 - 1:00 PM [Vault door permanently locked]
 
 30/03/2016 - 2:05 PM [Password incorrect message; attempts left; minutes till next attempt]
+
+ 
 ![](http://i.imgur.com/SfVmgui.jpg)
 
 ***
