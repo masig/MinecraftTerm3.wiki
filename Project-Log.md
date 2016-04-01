@@ -25,4 +25,6 @@ _**--- PROJECT #4 COMMENCEMENT ---**_
 ***
 01/04/2016 - 2:24 PM [Creation of lava pit]
 
+01/04/2016 - 3:05 PM [Successful implementation of piston system (requires further editing)]
+
 ![](http://i.imgur.com/DDBVLL0.jpg)
