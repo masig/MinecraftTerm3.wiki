@@ -9,13 +9,18 @@ _**--- PROJECT #4 COMMENCEMENT ---**_
 23/03/2016 - 9:52 AM [Password recognition coding commenced]
 
 23/03/2016 - 10:13 AM [Successful implementation of password code (requires further editing)]
+
+ 
+![](http://i.imgur.com/SfVmgui.jpg)
+
 ***
 30/03/2016 - 1:00 PM [Vault door permanently locked]
 
 30/03/2016 - 2:05 PM [Password incorrect message; attempts left; minutes till next attempt]
 
  
-![](http://i.imgur.com/SfVmgui.jpg)
+![](http://i.imgur.com/TiPnar2.jpg)
+
 
 ***
 01/04/2016 - 2:24 PM [Creation of lava pit]
