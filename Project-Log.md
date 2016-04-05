@@ -30,3 +30,6 @@ _**--- PROJECT #4 COMMENCEMENT ---**_
 ![](http://i.imgur.com/DDBVLL0.jpg)
 
 ***
+
+05/04/2016 - 8:43 AM [Security lock code finalized]
+
