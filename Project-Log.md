@@ -33,3 +33,5 @@ _**--- PROJECT #4 COMMENCEMENT ---**_
 
 05/04/2016 - 8:43 AM [Security lock code finalized]
 
+05/04/2016 - 9:17 AM [Code entered on Github successfully (refer to code "Security Lock")]
+
