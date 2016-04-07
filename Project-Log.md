@@ -36,3 +36,9 @@ _**--- PROJECT #4 COMMENCEMENT ---**_
 05/04/2016 - 9:17 AM [Code entered on Github successfully (refer to code "Security Lock")]
 
 ![](http://i.imgur.com/vYEx15L.jpg)
+
+***
+
+07/04/2016 - 9:40 AM [Interior design updated including walls and stairs (dark oak log, dark oak wood planks, glass)]
+
+![](http://i.imgur.com/iPIpdu6.jpg)
