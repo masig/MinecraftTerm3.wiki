@@ -41,4 +41,6 @@ _**--- PROJECT #4 COMMENCEMENT ---**_
 
 07/04/2016 - 9:40 AM [Interior design updated including walls and stairs (dark oak log, dark oak wood planks, glass)]
 
+07/04/2016 - 10:26 AM [Wireless modum development functional]
+
 ![](http://i.imgur.com/iPIpdu6.jpg)
