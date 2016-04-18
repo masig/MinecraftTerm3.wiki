@@ -44,3 +44,7 @@ _**--- PROJECT #4 COMMENCEMENT ---**_
 07/04/2016 - 10:26 AM [Wireless modum development functional]
 
 ![](http://i.imgur.com/iPIpdu6.jpg)
+
+***
+
+13/04/2016 - 2:23 PM [Permit turtle to work through wireless communication]
