@@ -49,12 +49,18 @@ _**--- PROJECT #4 COMMENCEMENT ---**_
 
 13/04/2016 - 2:23 PM [Permit turtle to work through wireless communication]
 
-13/04/2016 - 2:52 PM [Defense turtles successfully attack with flooding water]
+![](http://i.imgur.com/7L994tn.png)
 
-![](http://i.imgur.com/qNo4NPj.png)
+
 
 ***
 
-25/04/2016 - 12:55 PM [Updating and commenting of turtle defense code]
+25/04/2016 - 12:50 PM [Updating and commenting of turtle defense code]
 
-![](http://i.imgur.com/7L994tn.png)
+25/04/2016 - 1:08 PM [Defense turtles successfully attack with flooding water]
+
+
+
+
+
+![](http://i.imgur.com/qNo4NPj.png)
