@@ -56,3 +56,5 @@ _**--- PROJECT #4 COMMENCEMENT ---**_
 ***
 
 25/04/2016 - 12:55 PM [Updating and commenting of turtle defense code]
+
+![](http://i.imgur.com/7L994tn.png)
