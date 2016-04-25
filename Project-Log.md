@@ -57,7 +57,9 @@ _**--- PROJECT #4 COMMENCEMENT ---**_
 25/04/2016 - 1:08 PM [Defense turtles successfully attack with flooding water]
 
 _Coding view:_
+
 ![](http://i.imgur.com/qNo4NPj.png)
 
 _Defense turtle water attack:_
+
 ![](http://i.imgur.com/7L994tn.png)
