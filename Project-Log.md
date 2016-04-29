@@ -68,3 +68,10 @@ _Defense turtle water attack:_
 ***
 
 27/04/2016 - 3:05 PM [Attempt at GUI Interface (unsuccessful)]
+
+![](http://i.imgur.com/9AOFsmr.jpg)
+
+***
+
+29/04/2016 - 9:20 PM [Attempt at GUI Interface (progress made)]
+
