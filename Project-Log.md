@@ -66,6 +66,8 @@ _Defense turtle water attack:_
 ![](http://i.imgur.com/7L994tn.png)
 
 ***
+_**--- MID-PROJECT ASSESSMENT ---**_
+***
 
 27/04/2016 - 3:05 PM [Attempt at GUI Interface (unsuccessful)]
 
@@ -73,5 +75,10 @@ _Defense turtle water attack:_
 
 ***
 
-29/04/2016 - 9:20 PM [Attempt at GUI Interface (progress made)]
+29/04/2016 - 9:20 AM [Attempt at GUI Interface (progress made)]
 
+03/05/2016 - 10:30 AM [Attempt at GUI Interface (progress made)]
+
+![](http://i.imgur.com/onZ2l3V.jpg)\
+
+***
