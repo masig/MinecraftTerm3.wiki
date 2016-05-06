@@ -82,3 +82,6 @@ _**--- MID-PROJECT ASSESSMENT ---**_
 ![](http://i.imgur.com/onZ2l3V.jpg)\
 
 ***
+
+06/05/2016 - 2:00 PM [Determined how to access second layer of command line interface]
+
