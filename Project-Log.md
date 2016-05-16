@@ -87,3 +87,4 @@ _**--- MID-PROJECT ASSESSMENT ---**_
 10/05/2016 - 3:05 PM [Project coding progress made (note: difficulty due to lag)]
 
 ***
+16/05/2016 - 10:30 AM [Progress made. However, Lua does not allow calling of lines.]
