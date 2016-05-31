@@ -15,6 +15,8 @@ _Progress as of: April 25, 2016_
 * Security Lock (80%)
 * Main Computer (20%)
 
+***
+
 _Plan for completion_
 
 Complete coding and commenting:
