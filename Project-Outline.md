@@ -11,10 +11,15 @@ _Goal of Project:_ Firstly, to create a vault door security system. The followin
 ***
 _Progress as of: April 25, 2016_
 
-* Water Defence Turtle
-* Water Defence Turtle
-
+* Water Defence Turtle (100%)
+* Security Lock (80%)
+* Main Computer (20%)
 
 _Plan for completion_
 
-* Complete "Main Computer" code
+Complete coding and commenting:
+* Security Lock
+* Main Computer
+
+Review:
+* Water Defence Turtle
