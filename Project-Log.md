@@ -84,7 +84,17 @@ _**--- MID-PROJECT ASSESSMENT ---**_
 ***
 
 06/05/2016 - 2:00 PM [Determined how to access second layer of command line interface]
+
 10/05/2016 - 3:05 PM [Project coding progress made (note: difficulty due to lag)]
 
 ***
+
 16/05/2016 - 10:30 AM [Progress made. However, Lua does not allow calling of lines.]
+
+***
+
+31/05/2016 - 10:30 AM [Project completion: Finalization of "Water Defence Turtle", "Security Lock" and "Main Computer" code.]
+
+*** 
+_**--- PROJECT #4 COMPLETION ---**_
+***
