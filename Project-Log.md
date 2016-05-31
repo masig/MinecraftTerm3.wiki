@@ -91,6 +91,8 @@ _**--- MID-PROJECT ASSESSMENT ---**_
 
 16/05/2016 - 10:30 AM [Progress made. However, Lua does not allow calling of lines.]
 
+![](http://i.imgur.com/eE0LL4Z.jpg)
+
 ***
 
 31/05/2016 - 10:30 AM [Project completion: Finalization of "Water Defence Turtle", "Security Lock" and "Main Computer" code.]
